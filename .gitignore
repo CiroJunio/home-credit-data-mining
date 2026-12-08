@@ -1,0 +1,25 @@
+# Ambientes virtuais e caches Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+
+# Checkpoints de Jupyter
+.ipynb_checkpoints/
+
+# Datasets brutos / arquivos pesados (evita push acima do limite)
+*.csv
+*.parquet
+*.feather
+*.zip
+*.tar.gz
+data/raw/
+
+# Arquivos temporarios e de sistema
+tmp/
+.DS_Store
+Thumbs.db
